@@ -158,8 +158,6 @@ print("After pop/popitem:", dict_a)
 
 dict_a.clear()                 # Remove all items
 print("Cleared:", dict_a)
-<<<<<<< Updated upstream:1.Python/1.basic.py
-=======
 
 # ============================================================
 # 3.Operators
@@ -264,4 +262,3 @@ total_price = apple_price + orange_price
 print("Apple price " + str(apple_price) + " Bath")
 print("Orange price " + str(orange_price) + " Bath")
 print("Total cost " + str(total_price) + " bath")
->>>>>>> Stashed changes:1.python/1.basic.py
